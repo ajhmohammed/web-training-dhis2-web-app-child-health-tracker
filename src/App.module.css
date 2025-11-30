@@ -1,0 +1,11 @@
+@font-face {
+    font-family: 'Faruma';
+    src: url('./fonts/Faruma.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.dv-font-global, .dv-font-global * {
+    font-family: 'Faruma', sans-serif !important;
+    /* direction: rtl; */
+}
